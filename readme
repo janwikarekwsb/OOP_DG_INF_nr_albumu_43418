@@ -1,0 +1,20 @@
+Program jest prostą wypożyczalnią DVD napisaną w C#.
+Działa w konsoli i pozwala pokazać liste filmow, dodać film, wypożyczyć film, zwrócić film oraz zarządzać pracownikami. 
+Temat wybrałem taki, bo łatwo mi było tu zrobić klasy takie jak Film, Klient, Pracownik, Wypozyczenie i Wypozyczalnia.
+W projekcie są klasy: Osoba, Klient, Pracownik, Film, Wypozyczenie i Wypozyczalnia. Osoba jest klasą abstrakcyjną i przechowuje imię oraz nazwisko. 
+Klient dziedziczy po Osoba i ma dodatkowo IdKlienta. 
+Pracownik też dziedziczy po Osoba i ma IdPracownika.
+Film przechowuje dane filmu, czyli Id, tytul, gatunek, rok, cenę i informacje czy film jest dalej dostępny.
+Wypozyczenie łączy film, klienta i pracownika oraz zapisuje datę wypożyczenia i zwrotu. Wypozyczalnia trzyma listę filmów, pracowników i wypożyczeń.
+Najważniejsze metody w programie to Wypozycz(), Zwroc(), PokazDane(), CzyAktywne(),
+ZakonczWypozyczenie(), DodajFilm(), WypozyczFilm(), ZwrocFilm(), DodajPracownika() i UsunPracownika().
+Metody służą głównie do zmiany stanu obiektów, np. film zmienia się z dostępnego na wypożyczony. 
+Między klasami są proste relacje. Klient i Pracownik dziedziczą po Osoba, bo są rodzajem osoby.
+Wypozyczenie ma Film, Klienta i Pracownika, bo jedno wypożyczenie dotyczy konkretnego filmu i konkretnej osoby. 
+Wypozyczalnia ma listy filmów, wypożyczeń i pracowników, więc przechowuje wiele obiektów.
+W projekcie jest enkapsulacja, bo w klasie Film właściwość CzyDostepny ma prywatny setter i nie zmieniam jej bezposrednio. 
+Zmieniam ją tylko metodami Wypozycz() i Zwroc(). Dziedziczenie jest w klasach Klient i Pracownik, które dziedziczą po Osoba.
+Polimorfizm jest w metodzie PokazDane(), bo Klient i Pracownik nadpisują ją calkowicie po swojemu.
+Abstrakcja jest w klasie abstrakcyjnej Osoba, która jest ogólnym wzorem dla klienta i pracownika.
+Program pokazuje podstawowe rzeczy z OOP: klasy, obiekty, konstruktory, właściwości, metody, identyfikatory, relacje między klasami i cztery zasady OOP.
+AI użyłem jako pomoc przy uporządkowaniu kodu.
